@@ -2,6 +2,8 @@
 
 A Production Plan is a series of documents that describe the production process and costs in terms of time and money and takes into account everyone involved. The main goal of a Production Plan is to ensure that all deadlines are met. By making use of this plan, a team of diverse members with different backgrounds and specializations can organize in an effective manner by having a thorough breakdown of what tasks need to be done in a specific time window and the necessary resources. This way, the manufacturing of a game should face little to no bottlenecks or time-related issues.
 
+![](https://dqe6j84uqsgsc.cloudfront.net/wp-content/uploads/2013/05/PrepSchedule.jpg)
+
 A production plan should come together before the production process of a game starts and after the ideas such as mechanics, general lore and art and, overall, its core elements, are settled. 
 
 ## Components of a Prod. Plan
