@@ -10,10 +10,13 @@ There are many types of Production Plans for different industry models, but all 
 
 **Workforce breakdown:**
 A list with every member involved in the production and their specializations, schedules, availability throughout the development and the variety of tasks they could potentially do.
+
 **Required resources breakdown:**
 A list with every resource that will be needed during the production: from software licenses to physical spaces or hardware.
+
 **Milestones breakdown:**
 A detailed list of the different milestones to be achieved during the whole project’s duration and every task to be completed in order to meet said milestones.
+
 **Production schedule:**
 An excel-type document with the different tasks to be completed throughout the development and how long each of them will take. There should also be information about deadlines.
 
